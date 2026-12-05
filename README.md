@@ -20,4 +20,6 @@ Windows may show "Windows protected your PC" for a new program: click **More inf
 
 KeyTwin keeps the keys of the last two words in memory only, to be able to fix them; nothing you type is saved or sent anywhere.
 
+KeyTwin is free. Support the author: https://ko-fi.com/igorkyiv
+
 This repository contains only release files. Support: support@getkeytwin.com
